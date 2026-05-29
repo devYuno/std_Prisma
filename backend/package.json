@@ -20,6 +20,7 @@
     "typescript": "^6.0.3"
   },
   "dependencies": {
+    "@prisma/client": "^6.19.3",
     "@types/express": "^5.0.6",
     "config": "^4.4.1",
     "crypto-js": "^4.2.0",
